@@ -1,0 +1,10 @@
+com\example\userserviceSofein\controller\UserController.class
+com\example\userserviceSofein\entity\User.class
+com\example\userserviceSofein\UserServiceApplication.class
+com\example\userserviceSofein\dto\UpdateUserDto.class
+com\example\userserviceSofein\dto\UserEventDto.class
+com\example\userserviceSofein\dto\UserDto.class
+com\example\userserviceSofein\dto\CreateUserDto.class
+com\example\userserviceSofein\resource\UserResource.class
+com\example\userserviceSofein\service\UserService.class
+com\example\userserviceSofein\repository\UserRepository.class
